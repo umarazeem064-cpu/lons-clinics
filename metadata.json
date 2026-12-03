@@ -1,0 +1,6 @@
+{
+  "name": "Lone's Dental Clinic — Faisalabad",
+  "description": "Cosmetic & restorative dental care in Peoples Colony No. 2, Faisalabad. Led by Dr. Saira Lone (BDS, Gold Medalist) with 4.8★ Google rating across 248 patient reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
